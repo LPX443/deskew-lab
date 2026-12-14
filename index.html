@@ -23,7 +23,7 @@ code,.num{font-family:Consolas,monospace;font-weight:bold;letter-spacing:-.5px}
 @media(max-width:670px){.grid{grid-template-columns:1fr}#stats{grid-template-columns:1fr 1fr;row-gap:16px}.num{font-size:20px}h1{font-size:24px}nav{gap:6px}button{padding:6px 11px;font-size:13px}}
 </style>
 <main>
-<header><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" fill="#23314b" rx="10"/><g fill="none" stroke-width="2.5"><rect x="10" y="11" width="19" height="19" stroke="#e9ab65" transform="rotate(-15 20 20)"/><path d="M12 10h17v18H12z" stroke="#fff"/></g></svg>Deskew Lab</div><small>OpenCV　/　合成文档实验</small></header>
+<header><div class="brand"><svg viewBox="0 0 40 40"><rect width="40" height="40" fill="#23314b" rx="10"/><g fill="none" stroke-width="2.5"><rect x="10" y="11" width="19" height="19" stroke="#e9ab65" transform="rotate(-15 20 20)"/><path d="M12 10h17v18H12z" stroke="#fff"/></g></svg>Deskew Lab</div><small>OpenCV　/　合成文档实验　<a style="color:#354e86" href="https://github.com/LPX443/deskew-lab" target="_blank" rel="noopener noreferrer">源码 ↗</a></small></header>
 <div class="row"><div><h1>文档纠偏对照</h1><p>切换样本，比较原图、处理结果和角度误差。</p></div><code id="id"></code></div>
 <nav></nav>
 <div class="grid"><figure><div><b>输入图像</b><code id="angle"></code></div><img id="raw" alt="旋转后的合成文档"></figure><figure><div><b>处理结果</b><span id="state"></span></div><img id="out" alt="自动纠偏或待复核文档"></figure></div>
@@ -41,7 +41,7 @@ function show(i){
   $("#state").textContent=hold?"保留原图 · 需复核":"自动处理";
   $("#raw").src=r.raw;$("#out").src=r.output;
   $("#stats").innerHTML=[["候选线段",r.segments+" 条"],["建议校正角",r.angleOut+"°"],["基线残差",r.before+"°"],["新算法残差",r.after+"°"]].map(([k,v])=>`<section><small>${k}</small><div class="num">${v}</div></section>`).join("");
-  $("#note").textContent=hold?"候选线段数量、明暗对比或方向一致性不足，保留原图。下方残差按算法建议角计算，未应用到输出图像。":"新算法根据线段长度计算加权中位方向。残差取输入旋转角与建议校正角之和的绝对值，低于或等于 1° 视为通过。";
+  $("#note").textContent=hold?"候选线段数量、明暗对比或方向一致性不足，保留原图。残差按算法建议角计算，未应用到输出图像。":"新算法根据线段长度计算加权中位方向。残差取输入旋转角与建议校正角之和的绝对值，低于或等于 1° 视为通过。";
 }
 if(rows.length)show(0);
 </script></html>
