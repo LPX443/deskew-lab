@@ -2,7 +2,7 @@
 
 **同一个纠偏算法，为什么能处理一整页文字，却会把票据上的斜线当成正文？**
 
-[下载交互对照页](https://github.com/LPX443/deskew-lab/raw/refs/heads/main/docs/demo.html) · [常规测试明细](results/test/cases.csv) · [压力测试明细](results/stress/cases.csv) · [复核结果](results/quality.json)
+[**在线对照演示**](https://lpx443.github.io/deskew-lab/) · [下载交互对照页](https://github.com/LPX443/deskew-lab/raw/refs/heads/main/docs/demo.html) · [常规测试明细](results/test/cases.csv) · [压力测试明细](results/stress/cases.csv) · [复核结果](results/quality.json)
 
 A CPU document deskew pipeline with reproducible synthetic benchmarks, failure analysis and a manual review path. Python · NumPy · OpenCV
 
