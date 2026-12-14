@@ -1,0 +1,36 @@
+{
+  "dev": {
+    "total": 90,
+    "applied": 85,
+    "successful": 85,
+    "wrong": 0,
+    "review": 5,
+    "review_within_tolerance": 5,
+    "reasons": {
+      "few lines": 5
+    }
+  },
+  "test": {
+    "total": 325,
+    "applied": 309,
+    "successful": 309,
+    "wrong": 0,
+    "review": 16,
+    "review_within_tolerance": 16,
+    "reasons": {
+      "few lines": 16
+    }
+  },
+  "stress": {
+    "total": 84,
+    "applied": 1,
+    "successful": 0,
+    "wrong": 1,
+    "review": 83,
+    "review_within_tolerance": 8,
+    "reasons": {
+      "no lines": 60,
+      "few lines": 23
+    }
+  }
+}

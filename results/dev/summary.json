@@ -1,0 +1,71 @@
+{
+  "split": "dev",
+  "limit_deg": 1.0,
+  "environment": {
+    "Python": "3.12.14",
+    "NumPy": "2.2.6",
+    "OpenCV": "4.12.0"
+  },
+  "overall": {
+    "count": 90,
+    "baseline_hits": 45,
+    "revised_hits": 90,
+    "fixed": 45,
+    "regressions": 0,
+    "failed_both": 0,
+    "baseline_mae": 3.2222,
+    "revised_mae": 0.094
+  },
+  "by_type": {
+    "form": {
+      "count": 18,
+      "baseline_hits": 18,
+      "revised_hits": 18,
+      "fixed": 0,
+      "regressions": 0,
+      "failed_both": 0,
+      "baseline_mae": 0.0556,
+      "revised_mae": 0.0216
+    },
+    "receipt": {
+      "count": 18,
+      "baseline_hits": 2,
+      "revised_hits": 18,
+      "fixed": 16,
+      "regressions": 0,
+      "failed_both": 0,
+      "baseline_mae": 5.2222,
+      "revised_mae": 0.1985
+    },
+    "text": {
+      "count": 18,
+      "baseline_hits": 8,
+      "revised_hits": 18,
+      "fixed": 10,
+      "regressions": 0,
+      "failed_both": 0,
+      "baseline_mae": 2.3889,
+      "revised_mae": 0.1017
+    },
+    "faded": {
+      "count": 18,
+      "baseline_hits": 10,
+      "revised_hits": 18,
+      "fixed": 8,
+      "regressions": 0,
+      "failed_both": 0,
+      "baseline_mae": 2.6389,
+      "revised_mae": 0.031
+    },
+    "overlay": {
+      "count": 18,
+      "baseline_hits": 7,
+      "revised_hits": 18,
+      "fixed": 11,
+      "regressions": 0,
+      "failed_both": 0,
+      "baseline_mae": 5.8056,
+      "revised_mae": 0.1171
+    }
+  }
+}
